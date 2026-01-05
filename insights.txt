@@ -1,0 +1,35 @@
+Task 3: Outliers – Think Before Touching
+Column Chosen: Reviews
+
+I chose the Reviews column for outlier handling because it directly represents user engagement and has an extreme right-skew. A small number of apps receive millions of reviews, while the majority receive very few. This imbalance heavily distorts averages, correlations, and visual interpretations.
+
+Outliers in Reviews were capped using the IQR method instead of being removed. Removing them would discard highly successful apps that are genuinely popular and influential. Capping preserves their presence while preventing them from dominating the analysis.
+
+I intentionally did not touch outliers in other numeric columns such as Installs or Price. High install counts and high prices often reflect legitimate business outcomes rather than data errors. Applying blanket outlier removal across all columns would oversimplify the data and erase meaningful market signals.
+
+From a business perspective, review outliers represent blockbuster apps with massive reach. Ignoring them would understate competitive pressure and misrepresent user behavior on the platform.
+
+Task 5: EDA Insights (Max 4 Plots)
+Plot 1: App Category Competitiveness
+
+This plot was chosen to understand market saturation across categories. It answers the question: Which app categories are most competitive?
+The plot shows that a few categories dominate the store, indicating crowded markets where new apps face higher visibility challenges. This insight supports strategic decisions around category selection for new app launches.
+
+Plot 2: Free vs Paid Apps
+
+A bar chart was used to compare the number of free and paid apps. This plot answers the question: Do free apps dominate the Play Store?
+The dominance of free apps confirms that monetization is largely indirect, relying on ads or in-app purchases rather than upfront pricing. This supports a freemium-first business strategy.
+
+Plot 3: Rating vs Reviews
+
+A scatter plot was used to examine the relationship between ratings and reviews. The question answered here is: Does higher engagement lead to better ratings?
+The relationship appears weak, suggesting that popularity does not guarantee user satisfaction. High-review apps can still receive mediocre ratings, highlighting the importance of product quality beyond reach.
+
+Plot 4: Price vs Rating (Unexpected Insight)
+
+This plot was selected to uncover a non-obvious relationship between pricing and user satisfaction. Surprisingly, higher-priced apps do not consistently achieve higher ratings.
+This suggests that users hold paid apps to higher standards, and charging money increases scrutiny rather than perceived value. This insight challenges the assumption that price signals quality in app marketplaces.
+
+Final Insight
+
+The Play Store ecosystem rewards accessibility and scale more than price. Success is driven by visibility, engagement, and perceived value rather than upfront cost. Over-cleaning or over-simplifying this dataset would erase these realities and lead to flawed conclusions.
